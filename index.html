@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="LocalLift helps small businesses get found locally, respond to customers, and simplify back-office workflows. Explore our service demos.">
+<title>LocalLift — More customers. Less busywork.</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="header">
+  <div class="wrap nav">
+    <a class="brand" href="#" aria-label="LocalLift home"><span class="logo">↗</span>local<span>lift.</span></a>
+    <button id="menu" class="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="navlinks" aria-label="Main navigation"><a href="#services">Services</a><a href="#demo">See it in action</a><a href="#process">Process</a></nav>
+    <a class="button nav-cta" href="#contact">Get a free consultation <span>↗</span></a>
+  </div>
+</header>
+<main>
+<section class="hero">
+<div class="wrap hero-grid">
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="dot"></span> DIGITAL SYSTEMS FOR LOCAL BUSINESSES</div>
+    <h1>More customers.<br>Less <em>busywork.</em></h1>
+    <p>Get found on Google, respond to customers faster, and take repetitive admin work off your plate. Practical systems built for the way your small business runs.</p>
+    <div class="actions"><a class="button primary" href="#contact">Get a free consultation <span>↗</span></a><a class="button secondary" href="#demo">Explore the demos <span>↓</span></a></div>
+    <div class="hero-note">Built for local service businesses, shops & independent professionals.</div>
+  </div>
+  <div class="hero-visual" aria-label="Illustrative customer inquiry workflow">
+    <div class="visual-top"><div><div class="micro">YOUR BUSINESS AT A GLANCE</div><h2>One inquiry. A smoother day.</h2></div><div class="visual-tag">DEMO</div></div>
+    <div class="flow-row"><div class="step-icon green">↗</div><div><strong>Found on Google</strong><small>Customer discovers your business</small></div><span class="status">New lead</span></div>
+    <div class="line"></div>
+    <div class="flow-row"><div class="step-icon purple">✳</div><div><strong>Instant text-back</strong><small>Answers questions and requests details</small></div><span class="status">Replied</span></div>
+    <div class="line"></div>
+    <div class="flow-row"><div class="step-icon amber">▤</div><div><strong>Appointment-ready summary</strong><small>Everything you need, in one place</small></div><span class="status">Ready</span></div>
+    <div class="visual-footer"><span class="dot"></span> From first search to organized follow-up.</div>
+  </div>
+</div>
+</section>
+<div class="industry"><div class="wrap industry-inner"><span>For businesses like yours</span><span>Home services</span><span>Auto shops</span><span>Salons & studios</span><span>Local professionals</span></div></div>
+<section id="services" class="section wrap">
+  <div class="section-head"><div class="eyebrow dark">WHAT WE DO</div><h2>Three ways to make<br>your business run better.</h2><p>Start with the biggest bottleneck. Add more as your business grows.</p></div>
+  <div class="services-grid">
+    <article class="service"><div class="service-icon green">↗</div><h3>Get found locally</h3><p>Make it easier for nearby customers to find and understand your business.</p><ul><li>Google Business Profile review</li><li>Local keywords & on-page SEO</li><li>Business listing consistency</li><li>Search performance reporting</li></ul><a href="#demo" data-demo="seo">Explore local SEO <span>↗</span></a></article>
+    <article class="service"><div class="service-icon purple">✳</div><h3>Never leave leads hanging</h3><p>Help customers get an answer even when you're busy with the work itself.</p><ul><li>Missed-call text-back</li><li>AI-assisted receptionist workflows</li><li>FAQs, booking & human handoff</li><li>Follow-up and appointment reminders</li></ul><a href="#demo" data-demo="text">See customer automation <span>↗</span></a></article>
+    <article class="service"><div class="service-icon amber">▤</div><h3>Clear the back-office clutter</h3><p>Turn scattered notes, spreadsheets and intake forms into usable information.</p><ul><li>Spreadsheet cleanup & dashboards</li><li>Digital client intake forms</li><li>Pre-appointment summaries</li><li>Repeatable admin workflows</li></ul><a href="#demo" data-demo="office">See office automation <span>↗</span></a></article>
+  </div>
+</section>
+<section id="demo" class="demo-section section"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">TRY IT YOURSELF</div><h2>See what better looks like.</h2><p>Interactive examples using fictional businesses and customer information.</p></div>
+  <div class="tabs" role="tablist" aria-label="Service examples"><button role="tab" id="tab-text" aria-selected="true" aria-controls="panel" data-tab="text">Missed-call text-back</button><button role="tab" id="tab-office" aria-selected="false" aria-controls="panel" data-tab="office">Client intake & cleanup</button><button role="tab" id="tab-seo" aria-selected="false" aria-controls="panel" data-tab="seo">Local SEO audit</button></div>
+  <div id="panel" class="demo-grid" role="tabpanel" aria-labelledby="tab-text"></div>
+</div></section>
+<section class="section wrap" id="process"><div class="section-head"><div class="eyebrow dark">HOW IT WORKS</div><h2>Simple from day one.</h2><p>No complicated technology overhaul. Just useful improvements, one step at a time.</p></div>
+<div class="process-grid"><article><div class="number">01</div><h3>Understand the problem</h3><p>We look at your customer journey and daily tasks to identify what costs you time or opportunities.</p></article><article><div class="number">02</div><h3>Build the right system</h3><p>We agree on a clear scope and set up the tools that fit your existing business and budget.</p></article><article><div class="number">03</div><h3>Test, train, improve</h3><p>We check the workflow together, show you how to use it, and discuss ongoing support if you need it.</p></article></div>
+</section>
+<section id="contact" class="section contact"><div class="wrap contact-grid">
+<div><div class="eyebrow">LET'S TALK</div><h2>What would you<br>do with less admin?</h2><p>Tell us what you want to improve. We'll use that information to start a practical conversation about your business.</p><div class="contact-note">Practice website · No information is sent or stored.</div></div>
+<form id="contact-form"><label for="business">Business name</label><input id="business" name="business" placeholder="Your business name" required maxlength="80"><label for="interest">What do you need help with?</label><select id="interest" name="interest" required><option value="">Choose a service</option><option>Local SEO</option><option>Customer communication</option><option>Back-office organization</option><option>A bit of everything</option></select><label for="problem">Tell us about the problem</label><textarea id="problem" name="problem" rows="3" placeholder="I want to spend less time..." required maxlength="300"></textarea><button class="button primary" type="submit">Preview my consultation request <span>↗</span></button><div id="contact-result" role="status" hidden></div></form>
+</div></section>
+</main>
+<footer><div class="wrap footer-inner"><a class="brand" href="#"><span class="logo">↗</span>local<span>lift.</span></a><p>Independent digital services for small businesses.</p><span>Practice website · 2026</span></div></footer>
+</body>
+</html>
